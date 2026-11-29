@@ -7,7 +7,8 @@
 
 /* Home Page */
 .navbar{
-    padding: 24px 224px !important;
+    padding-left:224px !important;
+    padding-right:224px !important;
     background-color:#FFFFFFCC !important;
 .navbar-brand{
     font-weight: 700;
@@ -64,4 +65,22 @@ span {
         border-radius: 12px;
     }
 }
+}
+/* media query */
+@media (max-width: 768px) {
+.navbar{
+    padding: 24px 16px !important;
+}
+   .cart {
+       svg {
+           color: white;
+       }
+       background-color: #0F172A;
+       width: 44px;
+       height: 44px;
+       border-radius: 12px;
+       background-image: none;
+   }
+
+
 }
