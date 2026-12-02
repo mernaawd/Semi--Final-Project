@@ -1,13 +1,17 @@
 *{
-    margin:0;
-    padding:0;
+    margin:0 ;
+    padding:0 ;
     box-sizing:border-box;
 }
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 /* Home Page */
+/* header section */
+body{
+    background-color: #F8FAFC;
+}
 .navbar{
-    padding-left:224px !important;
+    padding-left:210px !important;
     padding-right:224px !important;
     background-color:#FFFFFFCC !important;
 .navbar-brand{
@@ -30,13 +34,17 @@ span {
             letter-spacing: 0px;
             vertical-align: middle;
 }
+ul{
+   margin-right: 115px !important;
+}
 .shopSection{
         color: #6366f1;
 }
 
     .searchInput{
-        width: 576px;
-        height: 44px;
+        margin-right: 50px;
+        width: 410px;
+        height: 40px;
         border: 1px solid #E2E8F0;
         border-radius: 12px;
         color:#7c7d7e;
@@ -66,6 +74,113 @@ span {
     }
 }
 }
+main{
+    padding-left:224px !important;
+    padding-right:224px !important;
+    .header{
+      height: 60px;
+    }
+    .left-sec{
+        h2{
+            font-weight: 700;
+            font-family: "Inter", sans-serif;
+            font-size: 30px;
+            line-height: 36px;
+            letter-spacing: 0ch;
+            vertical-align: middle;
+            color: #0F172A;
+            margin-bottom: 0px important;
+        }
+        p{
+            font-weight: 400;
+            font-family: "Inter", sans-serif;
+            font-size: 14px;
+            line-height: 20px;
+            letter-spacing: 0ch;
+            vertical-align: middle;
+            color: #62748E}
+            font-style:normal;
+    }
+    .dropdown{
+        padding: 14px  16px ;
+        width: 180px !important;
+        height: 48px !important;
+        background-color: white !important;
+        font-weight: 500 !important;
+        font-family: "Inter", sans-serif !important;
+        font-size: 14px !important;
+        p{
+            margin-bottom: 0px !important;
+        }
+                img {
+                    margin-left: 25px;
+                }
+        }
+     
+    }
+.card-body {
+.rate-sec{
+    svg{
+        color: #FFBA00
+    }
+    p{
+        font-weight: 400;
+        font-family: "Inter", sans-serif;
+        font-size: 12px;
+        line-height: 16px;
+        letter-spacing: 0ch;
+        vertical-align: middle;
+        color: #90A1B9
+    }
+}
+.card-text{
+    h5{
+        font-weight: 700;
+        font-family: "Inter", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0ch;
+        vertical-align: middle;
+        color: #0F172A;
+    }
+                p {
+                    font-weight: 400;
+                    font-family: "Inter", sans-serif;
+                    font-size: 14px;
+                    line-height: 20px;
+                    letter-spacing: 0ch;
+                    vertical-align: middle;
+                    color: #62748E;
+                }
+    .price-cart{
+
+    p{
+        font-weight: 700;
+        font-family: "Inter", sans-serif;
+        font-size: 20px;
+        line-height: 28px;
+        letter-spacing: 0ch;
+        vertical-align: middle;
+        color: #0F172A;}
+        
+    }
+    .add-to-cart{
+    background-color: #F1F5F9;
+    color: #0F172A;
+    margin-left: 85px;
+    padding: 12px !important;
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
 /* media query */
 @media (max-width: 768px) {
 .navbar{
