@@ -118,6 +118,9 @@ main{
         }
      
     }
+    .card{
+       height: 410px !important;
+    }
 .card-body {
 .rate-sec{
     svg{
@@ -146,7 +149,7 @@ main{
                 p {
                     font-weight: 400;
                     font-family: "Inter", sans-serif;
-                    font-size: 14px;
+                    font-size: 12px;
                     line-height: 20px;
                     letter-spacing: 0ch;
                     vertical-align: middle;
@@ -164,14 +167,31 @@ main{
         color: #0F172A;}
         
     }
+
+    .disc-price{
+       font-weight: 400;
+        font-family: "Inter", sans-serif;
+        font-size: 10px;
+        line-height:16px;
+        letter-spacing: 0ch;
+        vertical-align: middle;
+        color: #90A1B9;}
+    }
+      .add-to-disc-cart{
+        background-color: #F1F5F9;
+            color: #0F172A;
+            margin-left: 70px;
+            padding: 12px !important;
+    }
     .add-to-cart{
     background-color: #F1F5F9;
     color: #0F172A;
-    margin-left: 85px;
+    margin-left: 80px;
     padding: 12px !important;
         }
+
     }
-}
+
 
 
 
